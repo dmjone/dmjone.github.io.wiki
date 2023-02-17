@@ -1,1 +1,3 @@
-Welcome to the dmjone.github.io wiki!
+# Educational Resources for Computer Science and Engineering
+***
+
