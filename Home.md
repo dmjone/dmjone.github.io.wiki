@@ -1,5 +1,4 @@
 # Educational Resources for Computer Science and Engineering
-***
 ## Our Mission
 Everyone should have access to high-quality educational resources, regardless of background or financial means. At dmj.one, we aim to make this a reality by providing free, accessible, and engaging content for Computer Science and Engineering students.
 
